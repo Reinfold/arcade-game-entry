@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall — Keeper of the Last Light</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070d18; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; }
+  canvas { display: block; width: 100%; height: 100%; background: #0b1622; cursor: crosshair; }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: 6px; text-align: center;
+    color: rgba(255, 214, 140, 0.55); font: 12px/1.4 system-ui, sans-serif;
+    letter-spacing: 0.08em; pointer-events: none; user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">WASD / ARROWS MOVE &nbsp;·&nbsp; MOUSE AIM &nbsp;·&nbsp; CLICK / SPACE SHOOT &nbsp;·&nbsp; P PAUSE &nbsp;·&nbsp; R RESTART</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
